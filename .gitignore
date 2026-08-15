@@ -1,0 +1,27 @@
+﻿# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Build outputs
+build/
+dist/
+*.exe
+
+# Invoice / business data
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# Historical invoice folders
+2026.*/
+
+# Local working folders
+闲鱼接单启动包/
+.agents/
+
+# Local system files
+.DS_Store
+Thumbs.db
+desktop.ini
